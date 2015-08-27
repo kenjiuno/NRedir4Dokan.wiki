@@ -3,6 +3,7 @@
 [.symfix (Set Symbol Store Path)](https://msdn.microsoft.com/en-us/library/windows/hardware/ff565400(v=vs.85).aspx)
 
 ```
+ed nt!kd_ihvdriver_mask 4
 .symfix+ C:\DL\Symbols
 .sympath+ C:\Git\NRedir4Dokan\sys\objfre_win7_x86\i386
 .lsrcpath+ C:\Git\NRedir4Dokan\sys
