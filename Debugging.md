@@ -5,5 +5,6 @@
 ```
 .symfix+ C:\DL\Symbols
 .sympath+ C:\Git\NRedir4Dokan\sys\objfre_win7_x86\i386
+.lsrcpath+ C:\Git\NRedir4Dokan\sys
 .reload
 ```
